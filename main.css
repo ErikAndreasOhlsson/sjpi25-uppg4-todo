@@ -1,0 +1,11 @@
+h1 {
+
+    color: blue;
+}
+
+.completed {
+
+text-decoration: line-through;
+color:rgb(150, 176, 220);
+
+}
